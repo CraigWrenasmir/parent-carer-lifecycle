@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Parent &amp; Carer Lifecycle — Positive Partnerships Phase 5</title>
+<meta name="description" content="A year-round engagement strategy for Phase 5 Parent &amp; Carer workshops — how families discover us, prepare, gather, and stay connected between workshops. A digital team working strategy for director discussion.">
+<style>
+:root{
+  /* Positive Partnerships website tokens (positivepartnerships.com.au) */
+  --dark-purple:#330044;
+  --primary-purple:#712d90;
+  --purple-med:#584099;
+  --light-purple:#c2a7cf;
+  --mauve:#e0d3e7;
+  --light-mauve:#f5f2f6;
+  --dark-yellow:#f7941e;
+  --secondary-lime:#bbd64a;
+  --secondary-red:#f15b40;
+  --red:#dc2d27;
+  --blue:#2f5989;
+  --light-blue:#3d84cc;
+  --green:#198754;
+  --body-color:#333333;
+  --text-light-grey:#717067;
+  --tile-border:#e6e6e6;
+  --grey-20:#f5f5f5;
+  --white:#ffffff;
+  --link-color:#712d90;
+  --link-hover:#431b56;
+  --radius:8px;
+  --maxw:1140px;
+  --font:Arial,Roboto,-apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+  --font-head:"Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{
+  margin:0;background:var(--white);color:var(--body-color);
+  font-family:var(--font);font-size:17px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--link-color);text-decoration:underline;text-underline-offset:2px}
+a:hover{color:var(--link-hover)}
+h1,h2,h3,h4{font-family:var(--font-head);font-weight:400;line-height:1.15;margin:0;color:var(--dark-purple)}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem)}
+h3{font-size:1.35rem}
+h4{font-size:1.1rem;font-weight:700}
+p{margin:0 0 16px}
+strong{font-weight:700;color:inherit}
+ul,ol{margin:0 0 18px;padding-left:1.3em}
+li{margin:0 0 8px}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* ---------- HEADER BAR ---------- */
+.site-head{background:var(--white);border-bottom:1px solid var(--tile-border)}
+.site-head .container{display:flex;align-items:center;justify-content:space-between;
+  padding-top:16px;padding-bottom:16px;gap:16px;flex-wrap:wrap}
+.site-head img{height:40px;width:auto;display:block}
+.site-head .doc-tag{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--primary-purple);background:var(--light-mauve);border:1px solid var(--mauve);
+  padding:6px 14px;border-radius:100px}
+
+/* ---------- BANNER ---------- */
+.banner{background:var(--dark-purple);color:var(--white);position:relative;overflow:hidden}
+.banner::after{
+  content:"";position:absolute;top:-10px;right:-10px;width:46%;height:75%;opacity:.5;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.35) 2.2px, transparent 2.6px);
+  background-size:26px 26px;
+  -webkit-mask-image:linear-gradient(215deg,#000 30%,transparent 75%);
+  mask-image:linear-gradient(215deg,#000 30%,transparent 75%);
+}
+.banner .container{position:relative;z-index:1;padding-top:64px;padding-bottom:56px}
+.banner .kicker{font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--light-purple);margin-bottom:18px}
+.banner h1{color:var(--white);font-size:clamp(2.3rem,5.4vw,3.8rem);max-width:20ch}
+.banner .lead{font-size:clamp(1.05rem,1.9vw,1.3rem);color:var(--mauve);max-width:58ch;margin:20px 0 0;line-height:1.5}
+.banner .chips{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.banner .chip{font-size:.83rem;font-weight:700;padding:7px 15px;border-radius:100px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:var(--white)}
+.banner .chip.hot{background:var(--dark-yellow);border-color:var(--dark-yellow);color:var(--dark-purple)}
+.banner .note{margin-top:26px;font-size:.9rem;color:var(--light-purple);max-width:78ch;
+  border-left:3px solid var(--dark-yellow);padding-left:14px;line-height:1.55}
+
+/* ---------- STICKY IN-PAGE NAV ---------- */
+.page-nav{position:sticky;top:0;z-index:50;background:var(--white);
+  border-bottom:1px solid var(--tile-border);box-shadow:0 2px 10px rgba(51,0,68,.06)}
+.page-nav .container{display:flex;gap:2px;overflow-x:auto;padding-top:0;padding-bottom:0;scrollbar-width:none}
+.page-nav .container::-webkit-scrollbar{display:none}
+.page-nav a{flex:none;font-size:.86rem;font-weight:700;color:var(--body-color);text-decoration:none;
+  padding:14px 14px 11px;border-bottom:3px solid transparent;white-space:nowrap;transition:all .15s}
+.page-nav a:hover{color:var(--primary-purple)}
+.page-nav a.active{color:var(--primary-purple);border-bottom-color:var(--primary-purple)}
+
+/* ---------- SECTION BANDS ---------- */
+section{padding:60px 0;scroll-margin-top:60px}
+.bg-light{background:var(--light-mauve)}
+.bg-white{background:var(--white)}
+.sec-kicker{font-size:.83rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--dark-yellow);margin-bottom:10px}
+.sec-intro{font-size:1.12rem;color:var(--body-color);max-width:66ch;margin-top:14px}
+
+/* ---------- LOOP DIAGRAM ---------- */
+.loop{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;margin:44px 0 8px}
+.loop::before{content:"";position:absolute;top:36px;left:10%;right:10%;height:3px;
+  background:repeating-linear-gradient(90deg,var(--mauve) 0 10px,transparent 10px 18px)}
+.loop .node{position:relative;z-index:1;text-align:center;padding:0 8px;text-decoration:none;
+  color:inherit;display:block;transition:transform .18s}
+.loop .node:hover{transform:translateY(-4px)}
+.loop .orb{width:72px;height:72px;border-radius:50%;margin:0 auto;display:flex;align-items:center;
+  justify-content:center;font-weight:700;font-size:1.5rem;color:var(--white);
+  border:4px solid var(--white);box-shadow:0 3px 12px rgba(51,0,68,.18)}
+.loop .n1 .orb{background:var(--primary-purple)}
+.loop .n2 .orb{background:var(--dark-yellow)}
+.loop .n3 .orb{background:var(--blue)}
+.loop .n4 .orb{background:var(--secondary-red)}
+.loop .n5 .orb{background:var(--green)}
+.loop .lname{font-weight:700;font-size:1.02rem;margin-top:14px;color:var(--dark-purple)}
+.loop .ldesc{font-size:.83rem;color:var(--text-light-grey);margin-top:4px;line-height:1.35}
+.loop-return{font-size:.83rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--text-light-grey);text-align:center;margin-top:26px;
+  display:flex;align-items:center;gap:14px;justify-content:center}
+.loop-return::before,.loop-return::after{content:"";flex:1;max-width:120px;height:1px;background:var(--mauve)}
+
+/* ---------- STATS ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin:34px 0 8px}
+.stat{background:var(--white);border:1px solid var(--tile-border);border-radius:var(--radius);
+  padding:22px 20px;border-top:5px solid var(--primary-purple)}
+.bg-white .stat{background:var(--light-mauve);border-color:var(--mauve)}
+.stat:nth-child(2){border-top-color:var(--dark-yellow)}
+.stat:nth-child(3){border-top-color:var(--secondary-red)}
+.stat:nth-child(4){border-top-color:var(--green)}
+.stat .big{font-size:2.3rem;font-weight:700;color:var(--dark-purple);line-height:1}
+.stat .lab{font-size:.9rem;margin-top:8px;line-height:1.35}
+.stat .src{font-size:.76rem;color:var(--text-light-grey);margin-top:8px;text-transform:uppercase;letter-spacing:.05em}
+
+/* ---------- LEGEND & BADGES ---------- */
+.legend{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center;margin:26px 0 0;
+  padding:18px 22px;background:var(--white);border:1px solid var(--tile-border);border-radius:var(--radius)}
+.bg-white .legend{background:var(--light-mauve);border-color:var(--mauve)}
+.legend .lg{display:flex;align-items:center;gap:10px;font-size:.9rem}
+.badge{font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  padding:4px 12px;border-radius:100px;white-space:nowrap;display:inline-block}
+.badge.now{background:#e2efe8;color:var(--green)}
+.badge.next{background:#feeed8;color:#b56303}
+.badge.sig{background:var(--primary-purple);color:var(--white)}
+
+/* ---------- QUOTE ---------- */
+.quote{background:var(--dark-purple);color:var(--white);border-radius:var(--radius);
+  padding:34px 38px;margin:38px 0 0;position:relative;overflow:hidden}
+.quote::after{content:"";position:absolute;top:-6px;right:-6px;width:40%;height:100%;opacity:.4;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.35) 2px, transparent 2.4px);background-size:24px 24px;
+  -webkit-mask-image:linear-gradient(215deg,#000 25%,transparent 70%);mask-image:linear-gradient(215deg,#000 25%,transparent 70%)}
+.quote blockquote{margin:0;font-size:clamp(1.2rem,2.4vw,1.6rem);line-height:1.4;font-weight:400;position:relative;z-index:1}
+.quote cite{display:block;margin-top:14px;font-style:normal;font-size:.85rem;color:var(--light-purple);
+  font-weight:700;letter-spacing:.06em;text-transform:uppercase;position:relative;z-index:1}
+
+/* ---------- STAGE HEADER BAND ---------- */
+.stage-band{border-radius:var(--radius);overflow:hidden;margin:34px 0 26px;
+  border:1px solid var(--tile-border);background:var(--white)}
+.stage-band .top{padding:26px 30px;color:var(--white)}
+.stage-band.s1 .top{background:var(--primary-purple)}
+.stage-band.s2 .top{background:var(--dark-yellow)}
+.stage-band.s3 .top{background:var(--blue)}
+.stage-band.s4 .top{background:var(--secondary-red)}
+.stage-band.s5 .top{background:var(--green)}
+.stage-band .ws-k{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  opacity:.9;margin-bottom:8px}
+.stage-band h3{color:var(--white);font-size:1.6rem;font-weight:700}
+.stage-band .sub{margin:10px 0 0;opacity:.95;font-size:1rem;max-width:60ch;line-height:1.5}
+.stage-band .facts{display:flex;flex-wrap:wrap;background:var(--white)}
+.stage-band .fact{flex:1;min-width:140px;padding:15px 20px;border-right:1px solid var(--tile-border)}
+.stage-band .fact:last-child{border-right:none}
+.stage-band .fact .v{font-weight:700;font-size:1.02rem;color:var(--dark-purple)}
+.stage-band .fact .k{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--text-light-grey);margin-top:3px;font-weight:700}
+
+/* ---------- MOVE CARDS ---------- */
+.move{background:var(--white);border:1px solid var(--tile-border);border-radius:var(--radius);
+  margin:16px 0;padding:22px 24px;box-shadow:0 1px 4px rgba(51,0,68,.05)}
+.bg-white .move{border-color:var(--mauve);box-shadow:0 1px 4px rgba(51,0,68,.05)}
+.move .mv-head{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.move h4{margin:0;font-size:1.14rem;color:var(--dark-purple)}
+.move .mv-desc{font-size:.98rem;margin:10px 0 0}
+.move .mv-why{margin-top:14px;padding-top:13px;border-top:1px dashed var(--mauve);
+  font-size:.9rem;color:var(--text-light-grey)}
+.move .mv-why b{color:var(--body-color);font-weight:700}
+
+/* ---------- TABLES ---------- */
+.tbl-wrap{background:var(--white);border:1px solid var(--tile-border);border-radius:var(--radius);
+  overflow:hidden;margin:22px 0;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:560px}
+caption{text-align:left;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--white);background:var(--dark-purple);padding:12px 18px}
+th{text-align:left;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--dark-purple);font-weight:700;padding:12px 18px;background:var(--light-mauve);
+  border-bottom:2px solid var(--mauve)}
+td{padding:13px 18px;border-bottom:1px solid var(--grey-20);vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.k{font-weight:700;color:var(--primary-purple);white-space:nowrap}
+
+/* ---------- YEAR ARC ---------- */
+.arc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:34px 0 8px}
+.arc .yr{background:var(--white);border:1px solid var(--tile-border);border-radius:var(--radius);
+  padding:24px 22px;border-top:6px solid var(--primary-purple)}
+.arc .y2c{border-top-color:var(--dark-yellow)}
+.arc .y3c{border-top-color:var(--blue)}
+.arc .y{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--text-light-grey);display:block;margin-bottom:10px}
+.arc h4{margin:0 0 12px;font-size:1.16rem;color:var(--dark-purple)}
+.arc ul{margin:0;padding-left:1.15em;font-size:.92rem}
+.arc li{margin-bottom:8px}
+
+/* ---------- CRC PANEL ---------- */
+.crc{background:var(--mauve);border-radius:var(--radius);padding:26px 30px;margin:30px 0 0;
+  border-left:6px solid var(--primary-purple);font-size:1rem}
+.crc p{margin:0}
+
+/* ---------- SIGNATURE LIST ---------- */
+.sig-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:34px 0 8px}
+.sig-card{background:var(--white);border:1px solid var(--tile-border);border-radius:var(--radius);
+  padding:24px;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}
+.sig-card .num{width:44px;height:44px;border-radius:50%;background:var(--dark-purple);color:var(--white);
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.15rem}
+.sig-card h4{margin:2px 0 6px;font-size:1.1rem;color:var(--dark-purple)}
+.sig-card .d{font-size:.93rem;margin:0}
+
+/* ---------- MOCK-UPS ---------- */
+.mock{margin:28px 0;padding:24px;border:2px dashed var(--light-purple);border-radius:12px;background:rgba(113,45,144,.04)}
+.mock-tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--white);background:var(--primary-purple);padding:4px 12px;border-radius:100px;margin-bottom:16px}
+.mock-cap{font-size:.84rem;color:var(--text-light-grey);margin:14px 0 0;font-style:italic}
+.mock-row{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+
+/* email client */
+.m-email{background:#fff;border:1px solid var(--tile-border);border-radius:10px;overflow:hidden;
+  box-shadow:0 8px 28px rgba(51,0,68,.12);max-width:620px}
+.m-email .ehd{padding:14px 20px;border-bottom:1px solid #eee;background:#fafafa}
+.m-email .subj{font-weight:700;color:#1a1a1a;font-size:.98rem}
+.m-email .meta{color:#8a8a8a;font-size:.78rem;margin-top:3px}
+.m-email .ebd{padding:22px 24px;font-size:.9rem;line-height:1.55}
+.m-email .estrip{background:var(--dark-purple);color:var(--white);margin:-22px -24px 18px;padding:14px 24px;
+  font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.m-email .estrip b{display:block;font-size:1.05rem;letter-spacing:0;text-transform:none;margin-top:4px}
+.m-email .ebd p{margin:0 0 12px}
+.m-try{border-left:4px solid var(--dark-yellow);background:#fdf6ec;padding:12px 16px;border-radius:0 8px 8px 0;margin:14px 0}
+.m-try .lbl{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#b56303;margin-bottom:4px}
+.m-voice{background:var(--light-mauve);border-radius:8px;padding:12px 16px;margin:14px 0;font-style:italic;color:#5a4b62}
+.m-voice .who{font-style:normal;font-size:.74rem;font-weight:700;color:var(--primary-purple);margin-top:6px}
+.m-btn{display:inline-block;background:var(--primary-purple);color:#fff;border-radius:100px;
+  padding:9px 20px;font-size:.84rem;font-weight:700;margin-top:6px}
+.m-res{display:flex;gap:12px;align-items:center;border:1px solid #eee;border-radius:8px;padding:10px 14px;margin:8px 0}
+.m-res .rt{font-size:.64rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;
+  background:var(--blue);border-radius:5px;padding:3px 8px;white-space:nowrap}
+.m-res .rt.o{background:var(--dark-yellow)}
+.m-res .rt.g{background:var(--green)}
+.m-att{display:inline-flex;gap:8px;align-items:center;background:#f4f4f4;border:1px solid #e2e2e2;
+  border-radius:8px;padding:7px 14px;font-size:.8rem;font-weight:700;color:#555;margin-top:10px}
+
+/* rhythm calendar */
+.m-cal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.m-cal .term{background:#fff;border:1px solid var(--tile-border);border-radius:10px;padding:16px 14px;
+  border-top:5px solid var(--primary-purple)}
+.m-cal .term:nth-child(2){border-top-color:var(--dark-yellow)}
+.m-cal .term:nth-child(3){border-top-color:var(--blue)}
+.m-cal .term:nth-child(4){border-top-color:var(--secondary-red)}
+.m-cal h5{margin:0;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-light-grey)}
+.m-cal .mom{font-size:.92rem;font-weight:700;color:var(--dark-purple);margin:6px 0 10px;line-height:1.3}
+.m-cal .cchips{display:flex;flex-wrap:wrap;gap:6px}
+.m-cal .cc{font-size:.68rem;font-weight:700;border-radius:5px;padding:3px 8px;background:var(--light-mauve);color:var(--primary-purple)}
+.m-cal .cc.hot{background:var(--dark-purple);color:#fff}
+
+/* poster */
+.m-poster{background:#fff;border:1px solid var(--tile-border);border-radius:6px;box-shadow:0 8px 28px rgba(51,0,68,.14);
+  min-height:390px;max-width:280px;display:flex;flex-direction:column;overflow:hidden;margin:0 auto}
+.m-poster .ptop{background:var(--dark-purple);padding:16px 18px}
+.m-poster .ptop img{height:24px;width:auto}
+.m-poster .pbody{padding:18px;flex:1;display:flex;flex-direction:column}
+.m-poster h5{margin:0;font-size:1.18rem;line-height:1.25;color:var(--dark-purple);font-weight:700}
+.m-poster .psub{font-size:.78rem;margin:10px 0 0;line-height:1.45}
+.m-poster .pqr{margin-top:auto;display:flex;gap:12px;align-items:center}
+.m-poster .pqr .scan{font-size:.74rem;font-weight:700;color:var(--primary-purple);line-height:1.35}
+.m-poster .pfoot{background:var(--light-mauve);font-size:.6rem;padding:8px 18px;color:var(--text-light-grey);font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.qr{width:86px;height:86px;background:#fff;border:1px solid #e5e5e5;border-radius:6px;padding:7px;flex:none}
+.qr svg{width:100%;height:100%;display:block}
+
+/* newsletter blurb */
+.m-blurb{background:#fff;border:1px solid var(--tile-border);border-radius:10px;padding:20px 22px;
+  box-shadow:0 8px 28px rgba(51,0,68,.10);font-size:.88rem}
+.m-blurb .bl{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text-light-grey);
+  margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.m-blurb .copy{font-size:.64rem;background:var(--light-mauve);color:var(--primary-purple);padding:3px 10px;border-radius:100px;font-weight:700;white-space:nowrap}
+.m-blurb .snip{background:#faf8fb;border:1px dashed var(--mauve);border-radius:8px;padding:14px 16px;font-size:.85rem;line-height:1.55}
+
+/* demand dashboard */
+.m-dash{background:#fff;border:1px solid var(--tile-border);border-radius:10px;overflow:hidden;
+  box-shadow:0 8px 28px rgba(51,0,68,.12);max-width:640px}
+.m-dash .dh{background:var(--dark-purple);color:#fff;padding:12px 20px;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.m-dash .drow{display:grid;grid-template-columns:minmax(150px,190px) 1fr auto;gap:14px;align-items:center;
+  padding:12px 20px;border-bottom:1px solid #f2eef4;font-size:.85rem}
+.m-dash .drow:last-child{border-bottom:none}
+.m-dash .bar{height:10px;border-radius:100px;background:var(--light-mauve);overflow:hidden}
+.m-dash .bar i{display:block;height:100%;background:var(--primary-purple);border-radius:100px}
+.m-dash .cnt{font-weight:700;color:var(--dark-purple);white-space:nowrap;text-align:right}
+.m-dash .drow.hot{background:#f0f9f4}
+.m-dash .hot .bar i{background:var(--green)}
+.m-dash .sched{display:block;font-size:.62rem;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.05em}
+.m-dash .dfoot{padding:11px 20px;background:#faf8fb;font-size:.76rem;color:var(--text-light-grey);font-weight:700}
+
+/* browser frame */
+.m-browser{background:#fff;border:1px solid var(--tile-border);border-radius:10px;overflow:hidden;
+  box-shadow:0 8px 28px rgba(51,0,68,.12)}
+.m-browser .bbar{display:flex;align-items:center;gap:10px;background:#efeaf2;padding:9px 14px;border-bottom:1px solid var(--tile-border)}
+.m-browser .bdots{display:flex;gap:5px}
+.m-browser .bdots i{width:9px;height:9px;border-radius:50%;background:#d5c9dc;display:block}
+.m-browser .burl{flex:1;background:#fff;border-radius:100px;font-size:.7rem;color:#988fa0;padding:5px 14px;
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.m-kbyg .kban{background:var(--dark-purple);color:#fff;padding:16px 22px}
+.m-kbyg .kban .kk{font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--light-purple)}
+.m-kbyg .kban h5{margin:4px 0 0;color:#fff;font-size:1.15rem;font-weight:700}
+.m-kbyg .kgrid{display:grid;grid-template-columns:220px 1fr;gap:18px;padding:20px 22px}
+.m-kbyg .ph{background:linear-gradient(135deg,var(--mauve),var(--light-purple));border-radius:8px;
+  display:flex;align-items:center;justify-content:center;color:#544061;font-size:.72rem;font-weight:700;
+  text-align:center;padding:12px;min-height:86px;margin-bottom:10px;line-height:1.35}
+.m-kbyg .krow{display:flex;gap:10px;font-size:.82rem;padding:7px 0;border-bottom:1px solid #f4f0f6;line-height:1.4}
+.m-kbyg .krow:last-child{border-bottom:none}
+.m-kbyg .krow b{color:var(--dark-purple);flex:none;min-width:118px}
+.m-kbyg .kchips{display:flex;flex-wrap:wrap;gap:7px;padding:0 22px 20px}
+.m-kbyg .kc{font-size:.68rem;font-weight:700;background:var(--light-mauve);color:var(--primary-purple);
+  border-radius:100px;padding:4px 12px}
+
+/* phone */
+.m-phone{width:280px;background:#0f0f12;border-radius:38px;padding:10px;box-shadow:0 14px 36px rgba(0,0,0,.28);margin:0 auto}
+.m-phone .scr{background:#f2f2f7;border-radius:30px;padding:18px 13px;font-size:.78rem;line-height:1.45}
+.m-phone .from{text-align:center;font-size:.7rem;color:#8a8a8e;font-weight:700;margin-bottom:6px}
+.m-phone .day{text-align:center;font-size:.62rem;color:#8a8a8e;margin:12px 0 4px;font-weight:700}
+.m-phone .bub{background:#e9e9eb;color:#111;border-radius:16px 16px 16px 5px;padding:9px 12px;max-width:94%}
+
+/* one-page plan artefact */
+.m-plan{background:#fff;border:1px solid var(--tile-border);border-radius:10px;padding:26px 28px;max-width:560px;
+  box-shadow:0 8px 28px rgba(51,0,68,.12)}
+.m-plan .phd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;
+  border-bottom:3px solid var(--dark-purple);padding-bottom:10px}
+.m-plan .phd h5{margin:0;font-size:1.15rem;color:var(--dark-purple);font-weight:700}
+.m-plan .phd .pd{font-size:.74rem;color:var(--text-light-grey);font-weight:700}
+.m-plan .field{margin:18px 0 0}
+.m-plan .fl{font-size:.72rem;font-weight:700;color:var(--primary-purple);text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+.m-plan .line{border-bottom:1.5px solid var(--mauve);height:28px}
+.m-plan .hand{font-family:"Bradley Hand","Segoe Print","Comic Sans MS",cursive;color:#3d3d3d;
+  border-bottom:1.5px solid var(--mauve);padding:6px 2px 3px;font-size:.98rem}
+.m-plan .pfoot{margin-top:20px;background:var(--light-mauve);border-radius:8px;padding:10px 14px;
+  font-size:.78rem;font-weight:700;color:var(--primary-purple)}
+
+/* closing slide */
+.m-slide{background:var(--dark-purple);border-radius:10px;aspect-ratio:16/9;max-width:580px;color:#fff;
+  padding:32px 36px;position:relative;overflow:hidden;box-shadow:0 8px 28px rgba(51,0,68,.20);
+  display:flex;flex-direction:column}
+.m-slide::after{content:"";position:absolute;top:-8px;right:-8px;width:45%;height:70%;opacity:.45;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.35) 2px, transparent 2.4px);background-size:22px 22px;
+  -webkit-mask-image:linear-gradient(215deg,#000 25%,transparent 70%);mask-image:linear-gradient(215deg,#000 25%,transparent 70%)}
+.m-slide .sk{font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--dark-yellow)}
+.m-slide h5{color:#fff;font-size:clamp(1.1rem,2.6vw,1.55rem);font-weight:700;margin:10px 0 0;max-width:22ch;line-height:1.25;position:relative;z-index:1}
+.m-slide .ss{font-size:.84rem;color:var(--light-purple);margin-top:10px;max-width:38ch;position:relative;z-index:1}
+.m-slide .sqr{margin-top:auto;align-self:flex-end;display:flex;gap:12px;align-items:flex-end;position:relative;z-index:1}
+.m-slide .sqr .j{font-size:.7rem;font-weight:700;color:#fff;text-align:right;line-height:1.4}
+
+/* community thread */
+.m-thread{background:#fff;border:1px solid var(--tile-border);border-radius:10px;overflow:hidden;
+  box-shadow:0 8px 28px rgba(51,0,68,.12);max-width:620px}
+.m-thread .tp{padding:16px 20px;border-bottom:1px solid #f0f0f0;display:flex;gap:12px}
+.m-thread .tp.rep{background:#fcfbfd;padding-left:44px}
+.m-thread .av{width:38px;height:38px;border-radius:50%;background:var(--primary-purple);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.78rem;flex:none}
+.m-thread .av.o{background:var(--dark-yellow)}
+.m-thread .av.b{background:var(--blue)}
+.m-thread .pin{font-size:.6rem;font-weight:700;color:var(--secondary-red);text-transform:uppercase;letter-spacing:.08em}
+.m-thread .who{font-weight:700;font-size:.85rem;color:#222}
+.m-thread .who .role{color:var(--text-light-grey);font-weight:400}
+.m-thread .txt{font-size:.86rem;margin-top:3px;line-height:1.5}
+.m-thread .tfoot{padding:12px 20px;background:#faf8fb;font-size:.76rem;color:var(--text-light-grey);font-weight:700}
+
+@media (max-width:860px){
+  .mock-row{grid-template-columns:1fr}
+  .m-cal{grid-template-columns:1fr 1fr}
+  .m-kbyg .kgrid{grid-template-columns:1fr}
+  .m-dash .drow{grid-template-columns:1fr;gap:6px}
+  .m-dash .cnt{text-align:left}
+}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--dark-purple);color:var(--white);margin-top:0}
+.foot-in{max-width:var(--maxw);margin:0 auto;padding:44px 24px 56px;
+  display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:start;font-size:.88rem;line-height:1.7}
+.foot-in img{height:38px;width:auto}
+.foot-in .fr{color:var(--light-purple)}
+.foot-in b{color:var(--white)}
+
+@media (max-width:860px){
+  .loop{grid-template-columns:repeat(2,1fr);gap:26px 0}
+  .loop::before{display:none}
+  .arc{grid-template-columns:1fr}
+  .sig-grid{grid-template-columns:1fr}
+  .foot-in{grid-template-columns:1fr;gap:20px}
+}
+@media print{
+  .page-nav{display:none}
+  section{padding:28px 0;break-inside:avoid-page}
+  body{font-size:12px}
+  .banner .container{padding-top:30px;padding-bottom:26px}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= SITE HEADER ================= -->
+<div class="site-head">
+  <div class="container">
+    <img src="assets/pp-logo.svg" alt="Positive Partnerships logo">
+    <span class="doc-tag">Phase 5 · Digital Team Strategy</span>
+  </div>
+</div>
+
+<!-- ================= BANNER ================= -->
+<div class="banner">
+  <div class="container">
+    <div class="kicker">Parent &amp; Carer Workshops · Working Draft for Director Discussion</div>
+    <h1>The Parent &amp; Carer Lifecycle</h1>
+    <p class="lead">A year-round engagement strategy for Phase 5 — so that a workshop is the
+    <strong>peak</strong> of a family's relationship with Positive Partnerships, never the beginning
+    or the end of it.</p>
+    <div class="chips">
+      <span class="chip hot">2,000 face-to-face / yr</span>
+      <span class="chip hot">2,000 online / yr</span>
+      <span class="chip">4 delivery formats</span>
+      <span class="chip">Before · During · After</span>
+    </div>
+    <p class="note">Deliberately designed to receive the forthcoming Positive Partnerships × Autism CRC
+    co-authored work: the lifecycle holds the <em>shape</em> of engagement, so new guidance content
+    flows into every stage without redesign.</p>
+  </div>
+</div>
+
+<!-- ================= PAGE NAV ================= -->
+<nav class="page-nav" id="pagenav">
+  <div class="container">
+    <a href="#idea">The idea</a>
+    <a href="#belong">1 · Stay close</a>
+    <a href="#discover">2 · Discover</a>
+    <a href="#prepare">3 · Prepare</a>
+    <a href="#gather">4 · The workshop</a>
+    <a href="#sustain">5 · Sustain</a>
+    <a href="#arc">The phase arc</a>
+    <a href="#systems">What we build</a>
+    <a href="#standout">Where we stand out</a>
+  </div>
+</nav>
+
+<!-- ================= 01 THE IDEA ================= -->
+<section id="idea" class="bg-white">
+  <div class="container">
+    <div class="sec-kicker">The idea</div>
+    <h2>One workshop. A whole year.</h2>
+    <p class="sec-intro">Most programs treat a workshop as an event: promote it, run it, report it.
+    Phase 5 treats it as the visible peak of a continuous relationship. Everything here answers one
+    question — <strong>what is happening between a family and Positive Partnerships in the other
+    364 days?</strong></p>
+
+    <div class="loop">
+      <a class="node n1" href="#belong">
+        <div class="orb">1</div>
+        <div class="lname">Stay Close</div>
+        <div class="ldesc">Year-round connection, no workshop required</div>
+      </a>
+      <a class="node n2" href="#discover">
+        <div class="orb">2</div>
+        <div class="lname">Discover</div>
+        <div class="ldesc">How families hear a workshop is coming</div>
+      </a>
+      <a class="node n3" href="#prepare">
+        <div class="orb">3</div>
+        <div class="lname">Prepare</div>
+        <div class="ldesc">From registration to walking in the door</div>
+      </a>
+      <a class="node n4" href="#gather">
+        <div class="orb">4</div>
+        <div class="lname">The Workshop</div>
+        <div class="ldesc">The peak experience — and a content engine</div>
+      </a>
+      <a class="node n5" href="#sustain">
+        <div class="orb">5</div>
+        <div class="lname">Sustain</div>
+        <div class="ldesc">Networks, curation, and the loop closing</div>
+      </a>
+    </div>
+    <div class="loop-return">↩ alumni become the next year's inviters — the loop closes</div>
+
+    <div class="stats">
+      <div class="stat"><div class="big">2,000</div><div class="lab">face-to-face participants per year</div><div class="src">Phase 5 target</div></div>
+      <div class="stat"><div class="big">2,000</div><div class="lab">online participants per year</div><div class="src">Phase 5 target</div></div>
+      <div class="stat"><div class="big">~23</div><div class="lab">content pieces per year fuelling the loop</div><div class="src">Content plan</div></div>
+      <div class="stat"><div class="big">4</div><div class="lab">formats: face-to-face, online, info sessions, webinars</div><div class="src">Delivery mix</div></div>
+    </div>
+
+    <div class="legend">
+      <span class="lg"><span class="badge now">Ready now</span> current systems, this year</span>
+      <span class="lg"><span class="badge next">Build next</span> needs a small build or decision</span>
+      <span class="lg"><span class="badge sig">Signature move</span> what comparable programs aren't doing</span>
+    </div>
+
+    <div class="quote">
+      <blockquote>A parent's relationship with Positive Partnerships should never begin — or end — at a workshop.</blockquote>
+      <cite>The organising principle of this strategy</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 STAY CLOSE ================= -->
+<section id="belong" class="bg-light">
+  <div class="container">
+    <div class="sec-kicker">Stage one</div>
+    <h2>Stay close</h2>
+    <p class="sec-intro">How we remain in families' lives between workshops — present, useful, and remembered.</p>
+
+    <div class="stage-band s1">
+      <div class="top">
+        <div class="ws-k">Between workshops · all year</div>
+        <h3>Moment-based, not month-based</h3>
+        <p class="sub">The school year has an emotional calendar — transitions, parent–teacher interviews,
+        report season, holidays, the anxious lead-up to next year. Content lands when families are
+        living the moment, not when we happen to publish.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="v">Be useful first</div><div class="k">Principle</div></div>
+        <div class="fact"><div class="v">School-year rhythm</div><div class="k">Cadence</div></div>
+        <div class="fact"><div class="v">Their questions</div><div class="k">Fuel</div></div>
+      </div>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The school-year rhythm</h4><span class="badge sig">Signature move</span></div>
+      <p class="mv-desc">Map every planned content piece to a <em>moment</em> in the family school-year:
+      Term 1 settling-in, mid-year reviews and reports, NCCD conversations, holiday-routine planning,
+      Term 4 transition anxiety. The publishing calendar is the school year's emotional calendar.</p>
+      <p class="mv-why"><b>Why it stands out:</b> most programs publish on an internal schedule.
+      Arriving at the right moment is what makes a program feel like it <em>knows</em> families.</p>
+    </div>
+
+    <div class="mock">
+      <span class="mock-tag">Example · mock-up for discussion</span>
+      <div class="m-cal">
+        <div class="term">
+          <h5>Term 1</h5>
+          <div class="mom">Settling in &amp; new routines</div>
+          <div class="cchips">
+            <span class="cc">Fact sheet</span><span class="cc">Podcast ep.</span><span class="cc">Blog ×2</span><span class="cc hot">Campfire webinar</span>
+          </div>
+        </div>
+        <div class="term">
+          <h5>Term 2</h5>
+          <div class="mom">Reviews, reports &amp; NCCD conversations</div>
+          <div class="cchips">
+            <span class="cc">Fact sheet</span><span class="cc">Video explainer</span><span class="cc">Blog ×2</span><span class="cc">Podcast ep.</span>
+          </div>
+        </div>
+        <div class="term">
+          <h5>Term 3</h5>
+          <div class="mom">Momentum, friendships &amp; asking for help</div>
+          <div class="cchips">
+            <span class="cc">Fact sheet</span><span class="cc">Interactive tool</span><span class="cc">Blog</span><span class="cc hot">Campfire webinar</span>
+          </div>
+        </div>
+        <div class="term">
+          <h5>Term 4</h5>
+          <div class="mom">Transition season — new year, new class, new school</div>
+          <div class="cchips">
+            <span class="cc">Fact sheet</span><span class="cc">Video explainer</span><span class="cc">Podcast ×2</span><span class="cc hot">Campfire webinar</span>
+          </div>
+        </div>
+      </div>
+      <p class="mock-cap">The year's ~23 content pieces placed on the school-year rhythm — every piece lands inside the moment it serves. (Illustrative topics; the CRC co-authored guidance will shape the final spine.)</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The Field Guide — a micro-course, not a newsletter</h4><span class="badge next">Build next</span></div>
+      <p class="mv-desc">A ten-issue email series across the year. Each issue: one theme, one
+      "what you can do tomorrow" strategy, one parent voice. Families subscribe once and receive a
+      slow course, not organisational updates. Every issue is also a standing invitation to the next workshop.</p>
+      <p class="mv-why"><b>Why:</b> newsletters get archived; a course gets finished. It reframes staying subscribed as learning.</p>
+    </div>
+
+    <div class="mock">
+      <span class="mock-tag">Example · mock-up for discussion</span>
+      <div class="m-email">
+        <div class="ehd">
+          <div class="subj">The Field Guide · Issue 4 — The report-card conversation</div>
+          <div class="meta">Positive Partnerships &lt;hello@positivepartnerships.com.au&gt; · to Sam</div>
+        </div>
+        <div class="ebd">
+          <div class="estrip">The Field Guide · Issue 4 of 10<b>The report-card conversation</b></div>
+          <p>Reports land this month. For a lot of families they read like a verdict, when they
+          should read like a map — one marker on a much longer journey.</p>
+          <div class="m-try">
+            <div class="lbl">Try this week</div>
+            Before the report arrives, jot down two things your young person has grown in this
+            term that no report will measure. Bring them with you to the parent–teacher conversation.
+          </div>
+          <div class="m-voice">
+            "I stopped dreading report week when I started arriving with my own list."
+            <div class="who">— Jenna, parent of a Year 4 student</div>
+          </div>
+          <span class="m-btn">A workshop is coming to the Hunter — save your seat</span>
+        </div>
+      </div>
+      <p class="mock-cap">One issue of the ten-part Field Guide: one theme, one thing to try tomorrow, one parent voice — and a standing invitation to the next workshop.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The question harvest</h4><span class="badge sig">Signature move</span></div>
+      <p class="mv-desc">Every content piece, webinar, and workshop ends the same way: <em>"what's your
+      next question?"</em> Questions are collected (de-identified), themed quarterly, and become the next
+      quarter's content and workshop FAQs. Families literally steer the content pipeline.</p>
+      <p class="mv-why"><b>Why it stands out:</b> it turns content from broadcast into conversation — and gives us a
+      live, national picture of what parents are worrying about right now. Nobody in this space does this systematically.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>Parent-voice podcast as the trust engine</h4><span class="badge now">Ready now</span></div>
+      <p class="mv-desc">The ~4 planned podcast episodes are lived-experience stories, not expert lectures —
+      parents talking to parents about the moments the rhythm calendar names. Clips become the year's
+      most shareable social assets.</p>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <caption>The year's content, placed on the rhythm</caption>
+        <thead><tr><th>Medium</th><th>~Qty</th><th>Where it sits in the year</th></tr></thead>
+        <tbody>
+          <tr><td class="k">Fact sheets</td><td>~4</td><td>One per term, matched to that term's moment (settling in, reviews, planning, transition)</td></tr>
+          <tr><td class="k">Articles / blogs</td><td>~6</td><td>Question-harvest responses; community questions answered in public</td></tr>
+          <tr><td class="k">Videos / animations</td><td>~2</td><td>Short explainers for the two highest-anxiety moments (captioned + Auslan)</td></tr>
+          <tr><td class="k">Webinars</td><td>~3</td><td>The "campfire" gatherings that anchor the online community (see Stage 5)</td></tr>
+          <tr><td class="k">Podcast episodes</td><td>~4</td><td>One per term; parent voices on that term's moment</td></tr>
+          <tr><td class="k">Interactive tools</td><td>~1</td><td>A decision-support or checklist tool families return to (evergreen anchor)</td></tr>
+          <tr><td class="k">Emerging formats</td><td>~3</td><td>Held flexible — steered by the question harvest, not pre-committed</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 DISCOVER ================= -->
+<section id="discover" class="bg-white">
+  <div class="container">
+    <div class="sec-kicker">Stage two</div>
+    <h2>Discover — beyond the boosted post</h2>
+    <p class="sec-intro">Boosted Facebook posts stay in the mix — as the last layer, not the first.
+    The real reach comes from people families already trust.</p>
+
+    <div class="stage-band s2">
+      <div class="top">
+        <div class="ws-k">Promotion · 6 weeks before each workshop</div>
+        <h3>Trusted voices beat paid reach</h3>
+        <p class="sub">Families act on a recommendation from their child's teacher, their OT, their
+        playgroup, or another parent — far more than on an ad. Phase 5's own services put us in front
+        of all of those people every week.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="v">12,000 educators/yr</div><div class="k">Untapped channel</div></div>
+        <div class="fact"><div class="v">Demand-mapped</div><div class="k">Scheduling</div></div>
+        <div class="fact"><div class="v">Playbook, not ad-hoc</div><div class="k">Each region</div></div>
+      </div>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The partner relay</h4><span class="badge sig">Signature move</span></div>
+      <p class="mv-desc">Phase 5 trains ~12,000 school staff a year. Every Professional Learning workshop
+      and Whole School engagement ends with a ready-made <strong>"invite the families" pack</strong>:
+      a school-newsletter blurb, a Seesaw/Class Dojo snippet, a printable QR poster for the front office.
+      Educators become the distribution network for the parent workshops — and it strengthens the
+      home–school partnership message they've just learned.</p>
+      <p class="mv-why"><b>Why it stands out:</b> we already reach the most trusted adults in every school
+      community. Cross-service referral at this scale is a channel money can't buy — and no comparable program is engineering it.</p>
+    </div>
+
+    <div class="mock">
+      <span class="mock-tag">Example · the "invite the families" pack</span>
+      <div class="mock-row">
+        <div class="m-poster">
+          <div class="ptop"><img src="assets/pp-logo-white.svg" alt="Positive Partnerships"></div>
+          <div class="pbody">
+            <h5>Want a workshop for parents &amp; carers near you?</h5>
+            <p class="psub">Free one-day workshops for parents and carers of autistic school-aged
+            children — practical, evidence-based, and run by experienced facilitators.</p>
+            <div class="pqr">
+              <div class="qr"><svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g fill="#1a1a1a"><rect width="7" height="7"/><rect x="14" width="7" height="7"/><rect y="14" width="7" height="7"/><rect x="9" y="1" width="1" height="1"/><rect x="11" width="1" height="2"/><rect x="9" y="3" width="2" height="1"/><rect x="12" y="3" width="1" height="2"/><rect x="8" y="5" width="1" height="2"/><rect x="10" y="6" width="2" height="1"/><rect y="9" width="2" height="1"/><rect x="3" y="8" width="1" height="2"/><rect x="5" y="10" width="2" height="1"/><rect x="1" y="12" width="1" height="1"/><rect x="4" y="12" width="2" height="1"/><rect x="8" y="8" width="2" height="2"/><rect x="11" y="9" width="1" height="2"/><rect x="13" y="8" width="1" height="1"/><rect x="15" y="9" width="2" height="1"/><rect x="18" y="8" width="1" height="2"/><rect x="20" y="10" width="1" height="1"/><rect x="9" y="12" width="1" height="2"/><rect x="12" y="12" width="2" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="17" y="11" width="1" height="2"/><rect x="19" y="13" width="2" height="1"/><rect x="8" y="15" width="1" height="1"/><rect x="10" y="16" width="2" height="1"/><rect x="13" y="15" width="1" height="2"/><rect x="15" y="17" width="2" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="9" y="18" width="1" height="2"/><rect x="12" y="19" width="2" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="19" y="17" width="2" height="2"/></g><g fill="#fff"><rect x="1" y="1" width="5" height="5"/><rect x="15" y="1" width="5" height="5"/><rect x="1" y="15" width="5" height="5"/></g><g fill="#1a1a1a"><rect x="2" y="2" width="3" height="3"/><rect x="16" y="2" width="3" height="3"/><rect x="2" y="16" width="3" height="3"/></g></svg></div>
+              <div class="scan">Scan to raise your hand —<br>we'll bring a workshop to your region.</div>
+            </div>
+          </div>
+          <div class="pfoot">Free · Funded by the Australian Government Department of Education</div>
+        </div>
+        <div>
+          <div class="m-blurb">
+            <div class="bl">School newsletter blurb — paste &amp; send <span class="copy">Copy</span></div>
+            <div class="snip"><strong>For our families:</strong> Positive Partnerships runs free
+            one-day workshops for parents and carers of autistic children — practical strategies,
+            other parents who get it, and no cost to attend. A workshop is coming to our region on
+            Saturday 14 March. Places are free but limited:
+            <u>positivepartnerships.com.au/workshops</u></div>
+          </div>
+          <div class="m-blurb" style="margin-top:16px">
+            <div class="bl">Seesaw / Class Dojo snippet <span class="copy">Copy</span></div>
+            <div class="snip">Families — a free Positive Partnerships workshop for parents &amp;
+            carers of autistic students is coming to our area, Sat 14 Mar. Great practical day;
+            the office has printed flyers. 💜</div>
+          </div>
+        </div>
+      </div>
+      <p class="mock-cap">Every Professional Learning participant leaves with this pack — front-office QR poster, newsletter blurb, and app snippet — ready to forward the moment they're back at school.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>Demand-mapped scheduling — "bring a workshop near me"</h4><span class="badge sig">Signature move</span></div>
+      <p class="mv-desc">A standing expression-of-interest register: any family, anywhere, any time can
+      raise a hand for a workshop in their region. The postcode heat-map informs where workshops are
+      scheduled — and when one lands, everyone who raised a hand gets the first invitation:
+      <em>"You asked. We're coming."</em></p>
+      <p class="mv-why"><b>Why it stands out:</b> promotion usually starts from zero in each region.
+      This flips it — workshops arrive pre-sold, with a warm list and evidence-based site selection.
+      It also gives the director a live national demand picture for reporting.</p>
+    </div>
+
+    <div class="mock">
+      <span class="mock-tag">Example · the demand map, as the team would see it</span>
+      <div class="m-dash">
+        <div class="dh">EOI register · workshop demand by region</div>
+        <div class="drow hot">
+          <div>Newcastle &amp; Hunter, NSW<span class="sched">✓ Scheduled 14 Mar — 214 invitations sent</span></div>
+          <div class="bar"><i style="width:100%"></i></div>
+          <div class="cnt">214</div>
+        </div>
+        <div class="drow">
+          <div>Toowoomba &amp; Darling Downs, QLD</div>
+          <div class="bar"><i style="width:78%"></i></div>
+          <div class="cnt">168</div>
+        </div>
+        <div class="drow">
+          <div>Launceston &amp; North, TAS</div>
+          <div class="bar"><i style="width:57%"></i></div>
+          <div class="cnt">121</div>
+        </div>
+        <div class="drow">
+          <div>Wagga Wagga &amp; Riverina, NSW</div>
+          <div class="bar"><i style="width:41%"></i></div>
+          <div class="cnt">87</div>
+        </div>
+        <div class="drow">
+          <div>Mandurah &amp; Peel, WA</div>
+          <div class="bar"><i style="width:30%"></i></div>
+          <div class="cnt">64</div>
+        </div>
+        <div class="dfoot">1,842 families on the register nationally · every scheduled workshop launches to its warm list first</div>
+      </div>
+      <p class="mock-cap">"Bring a workshop near me" register (illustrative numbers) — demand decides where workshops land, and the moment one is scheduled, everyone who raised a hand hears first.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The region playbook</h4><span class="badge now">Ready now</span></div>
+      <p class="mv-desc">When a workshop is scheduled, a repeatable six-week sequence spins up:
+      week 6 — EOI list and past regional participants emailed; week 5 — partner packs to local schools,
+      clinics, playgroups and LACs; week 4 — local media and community noticeboards; weeks 3–1 —
+      targeted social as the final layer, retargeting the already-warm. Same playbook every region, refined each time.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>Alumni ambassadors</h4><span class="badge next">Build next</span></div>
+      <p class="mv-desc">Past participants get shareable "I'm going" / "I went" assets and a personal
+      bring-another-parent invitation when a workshop returns to their region. Word-of-mouth is the
+      strongest channel we have — this gives it something to carry.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>Trusted waiting rooms</h4><span class="badge now">Ready now</span></div>
+      <p class="mv-desc">A print-ready kit for the places families already sit and wait: OT, speech and
+      paediatric clinics, playgroups, libraries. One QR code — to the EOI register when no workshop is
+      scheduled, to registration when one is. The kit works all year, not just in campaign windows.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 PREPARE ================= -->
+<section id="prepare" class="bg-light">
+  <div class="container">
+    <div class="sec-kicker">Stage three</div>
+    <h2>Prepare — arrive already welcome</h2>
+    <p class="sec-intro">The experience between "I registered" and "I walked in" decides who actually
+    turns up — and how much the day itself can achieve.</p>
+
+    <div class="stage-band s3">
+      <div class="top">
+        <div class="ws-k">Pre-workshop · registration to arrival</div>
+        <h3>Practise what we teach</h3>
+        <p class="sub">We teach schools that predictability reduces anxiety. Our own pre-workshop
+        experience should be the best demonstration of that principle a family has ever received.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="v">Reduce no-shows</div><div class="k">Goal one</div></div>
+        <div class="fact"><div class="v">Start at application</div><div class="k">Goal two</div></div>
+        <div class="fact"><div class="v">Feel seen, day one</div><div class="k">Goal three</div></div>
+      </div>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>Know before you go</h4><span class="badge sig">Signature move</span></div>
+      <p class="mv-desc">Every venue gets a pre-visit page: photos of the room and entrance, the day's
+      agenda, parking and transport, who will be there, sensory information, quiet-space details.
+      The same practice we recommend schools offer autistic students — offered to their parents by us.</p>
+      <p class="mv-why"><b>Why it stands out:</b> pre-visit accessibility stories exist for children and
+      almost never for parents — many of whom are autistic themselves or carrying real anxiety about
+      walking into a room of strangers. It removes a genuine attendance barrier and it <em>is</em> the message.</p>
+    </div>
+
+    <div class="mock">
+      <span class="mock-tag">Example · a venue's know-before-you-go page</span>
+      <div class="m-browser m-kbyg">
+        <div class="bbar">
+          <div class="bdots"><i></i><i></i><i></i></div>
+          <div class="burl">positivepartnerships.com.au/workshops/newcastle/know-before-you-go</div>
+        </div>
+        <div class="kban">
+          <div class="kk">Know before you go</div>
+          <h5>Newcastle workshop · Saturday 14 March</h5>
+        </div>
+        <div class="kgrid">
+          <div>
+            <div class="ph">📷 Photo of the room you'll be in — tables of six, windows along one side</div>
+            <div class="ph">📷 The entrance on Llewellyn St, with the ramp and parking area</div>
+          </div>
+          <div>
+            <div class="krow"><b>The day's shape</b><span>Arrive from 9:15 · start 9:45 · finish 3:30. Sessions run 90 minutes with real breaks between.</span></div>
+            <div class="krow"><b>Who'll be there</b><span>Two facilitators (Kate and Marcus) and around 30 other parents and carers.</span></div>
+            <div class="krow"><b>Quiet space</b><span>A quiet room is open all day. Use it any time — no explanation needed.</span></div>
+            <div class="krow"><b>Food</b><span>Morning tea and lunch provided. Tell us dietary needs at registration.</span></div>
+            <div class="krow"><b>Getting there</b><span>Free on-site parking, step-free entrance, 400m from the bus interchange.</span></div>
+          </div>
+        </div>
+        <div class="kchips">
+          <span class="kc">Auslan interpreting on request</span>
+          <span class="kc">Captioned videos</span>
+          <span class="kc">Breaks every 90 minutes</span>
+          <span class="kc">Come as you are</span>
+        </div>
+      </div>
+      <p class="mock-cap">Photos, people, timings, sensory information — the predictability we teach schools to offer students, offered to their parents by us.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>Pre-load the 101</h4><span class="badge now">Ready now</span></div>
+      <p class="mv-desc">A 20-minute welcome pathway on the online learning platform — one short video and
+      one interactive check — sent with the confirmation. Families arrive with the shared foundation done,
+      so the workshop day starts at application, not awareness. (Already a blueprint principle; this makes it real.)</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>"Tell us about your young person"</h4><span class="badge next">Build next</span></div>
+      <p class="mv-desc">One optional question at registration: <em>what's one thing you're hoping this day
+      helps with?</em> Facilitators walk in knowing the room's themes; families hear their own situations
+      echoed in the first session. The cheapest personalisation there is.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The arrival journey</h4><span class="badge now">Ready now</span></div>
+      <p class="mv-desc">Confirmation with calendar hold → know-before-you-go page a week out →
+      SMS two days before with a "bring one question" prompt → morning-of reminder with parking and
+      the quiet-space note. An automated sequence, built once, run for every workshop.</p>
+      <p class="mv-why"><b>Why:</b> every recovered no-show is a target participant we already paid to reach.</p>
+    </div>
+
+    <div class="mock">
+      <span class="mock-tag">Example · the arrival journey by SMS</span>
+      <div class="m-phone">
+        <div class="scr">
+          <div class="from">Positive Partnerships</div>
+          <div class="day">Monday · after registration</div>
+          <div class="bub">Hi Sam — you're booked for the parent &amp; carer workshop on Sat 14 Mar. Your 20-minute welcome pathway is ready when you are: pp.au/welcome</div>
+          <div class="day">Thursday · two days out</div>
+          <div class="bub">Two days to go. What's one question you'd love answered on Saturday? Bring it with you. Here's what to expect on the day: pp.au/newcastle</div>
+          <div class="day">Saturday · 7:45 am</div>
+          <div class="bub">Today's the day 😊 Free parking off Llewellyn St, quiet room open from 9:00, morning tea from 9:15. We're looking forward to meeting you.</div>
+        </div>
+      </div>
+      <p class="mock-cap">Three texts, automated once, sent for every workshop — each one lowers the barrier a little further.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 THE WORKSHOP ================= -->
+<section id="gather" class="bg-white">
+  <div class="container">
+    <div class="sec-kicker">Stage four</div>
+    <h2>The workshop — peak, not product</h2>
+    <p class="sec-intro">The day itself belongs to the facilitation team and the co-designed program.
+    The digital team's job is to make sure the day connects backwards and forwards.</p>
+
+    <div class="stage-band s4">
+      <div class="top">
+        <div class="ws-k">The day · face-to-face &amp; online formats</div>
+        <h3>The day is also an engine</h3>
+        <p class="sub">Beyond being a great experience — experiential, UDL-designed, 90-minute blocks,
+        leave with a usable artefact — the day generates the fuel for everything else in the lifecycle.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="v">Leave with a plan</div><div class="k">Artefact</div></div>
+        <div class="fact"><div class="v">Network in the room</div><div class="k">Connection</div></div>
+        <div class="fact"><div class="v">Questions captured</div><div class="k">Content fuel</div></div>
+      </div>
+    </div>
+
+    <div class="mock">
+      <span class="mock-tag">Example · the artefact families leave with</span>
+      <div class="m-plan">
+        <div class="phd">
+          <h5>My one-page plan</h5>
+          <span class="pd">Newcastle workshop · 14 March</span>
+        </div>
+        <div class="field">
+          <div class="fl">The thing that matters most for my young person right now</div>
+          <div class="hand">Mornings — getting out the door without everything falling apart</div>
+        </div>
+        <div class="field">
+          <div class="fl">One strategy I'll try this term</div>
+          <div class="line"></div><div class="line"></div>
+        </div>
+        <div class="field">
+          <div class="fl">One thing I'll share with school</div>
+          <div class="line"></div>
+        </div>
+        <div class="field">
+          <div class="fl">My next question</div>
+          <div class="line"></div>
+        </div>
+        <div class="pfoot">Bring this to the Term 2 campfire webinar — we'll check in on it together.</div>
+      </div>
+      <p class="mock-cap">Not a workbook — one page, in their own words, built across the day. It goes home on the fridge, comes back digitised in the 48-hour follow-up, and gets revisited at the six-month check-back.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>Join the network before you leave the building</h4><span class="badge next">Build next</span></div>
+      <p class="mv-desc">Community sign-up happens live in the closing session — everyone joins the online
+      parent network together, in the room, alongside the people they've just spent the day with.
+      The network exists before the goodbye, so "stay connected" is a fact, not a flyer.</p>
+    </div>
+
+    <div class="mock">
+      <span class="mock-tag">Example · the closing slide, 3:15 pm</span>
+      <div class="m-slide">
+        <div class="sk">Before you leave</div>
+        <h5>The network already exists — you're sitting in it.</h5>
+        <p class="ss">Two minutes, right now, together: join the national parent &amp; carer community alongside the people you've spent today with.</p>
+        <div class="sqr">
+          <div class="j">Scan to join —<br>next campfire: 12 May</div>
+          <div class="qr"><svg viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g fill="#1a1a1a"><rect width="7" height="7"/><rect x="14" width="7" height="7"/><rect y="14" width="7" height="7"/><rect x="9" y="1" width="1" height="1"/><rect x="11" width="1" height="2"/><rect x="9" y="3" width="2" height="1"/><rect x="12" y="3" width="1" height="2"/><rect x="8" y="5" width="1" height="2"/><rect x="10" y="6" width="2" height="1"/><rect y="9" width="2" height="1"/><rect x="3" y="8" width="1" height="2"/><rect x="5" y="10" width="2" height="1"/><rect x="1" y="12" width="1" height="1"/><rect x="4" y="12" width="2" height="1"/><rect x="8" y="8" width="2" height="2"/><rect x="11" y="9" width="1" height="2"/><rect x="13" y="8" width="1" height="1"/><rect x="15" y="9" width="2" height="1"/><rect x="18" y="8" width="1" height="2"/><rect x="20" y="10" width="1" height="1"/><rect x="9" y="12" width="1" height="2"/><rect x="12" y="12" width="2" height="1"/><rect x="15" y="12" width="1" height="1"/><rect x="17" y="11" width="1" height="2"/><rect x="19" y="13" width="2" height="1"/><rect x="8" y="15" width="1" height="1"/><rect x="10" y="16" width="2" height="1"/><rect x="13" y="15" width="1" height="2"/><rect x="15" y="17" width="2" height="1"/><rect x="18" y="15" width="1" height="1"/><rect x="9" y="18" width="1" height="2"/><rect x="12" y="19" width="2" height="1"/><rect x="16" y="19" width="1" height="1"/><rect x="19" y="17" width="2" height="2"/></g><g fill="#fff"><rect x="1" y="1" width="5" height="5"/><rect x="15" y="1" width="5" height="5"/><rect x="1" y="15" width="5" height="5"/></g><g fill="#1a1a1a"><rect x="2" y="2" width="3" height="3"/><rect x="16" y="2" width="3" height="3"/><rect x="2" y="16" width="3" height="3"/></g></svg></div>
+        </div>
+      </div>
+      <p class="mock-cap">Everyone joins in the room, together — so the online community launches with the warmth of the day still in it.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The day feeds the loop</h4><span class="badge sig">Signature move</span></div>
+      <p class="mv-desc">Questions from the car park conversations, the sticky-note walls, and the
+      unanswered hands all get captured (de-identified) into the question harvest. Each workshop makes
+      the next quarter's content — and the next workshop — measurably sharper.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>Book the next touch on the day</h4><span class="badge now">Ready now</span></div>
+      <p class="mv-desc">Before leaving, families can register for the next campfire webinar and opt in
+      to the Field Guide. Nobody exits the day into silence; the next contact has a date on it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 SUSTAIN ================= -->
+<section id="sustain" class="bg-light">
+  <div class="container">
+    <div class="sec-kicker">Stage five</div>
+    <h2>Sustain — the campfire, not the forum</h2>
+    <p class="sec-intro">Post-workshop networking usually means an online group that goes quiet in six
+    weeks. We design for rhythm instead of permanence.</p>
+
+    <div class="stage-band s5">
+      <div class="top">
+        <div class="ws-k">Post-workshop · ongoing</div>
+        <h3>Networks with a heartbeat</h3>
+        <p class="sub">Always-on communities die of silence. A campfire community is <em>lit</em> at
+        scheduled moments — gathered, facilitated, warm — and quietly curated in between. Families
+        know when to come back, and what they'll find.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="v">48 hours</div><div class="k">First follow-up</div></div>
+        <div class="fact"><div class="v">Termly</div><div class="k">Campfire rhythm</div></div>
+        <div class="fact"><div class="v">6 months</div><div class="k">Check-back</div></div>
+      </div>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The 48-hour follow-through</h4><span class="badge next">Build next</span></div>
+      <p class="mv-desc">Within two days: their workshop artefact digitised and returned, plus a starter
+      pack matched to what they told us at registration and on the day. Not "here are all our resources" —
+      <em>here are your three</em>.</p>
+    </div>
+
+    <div class="mock">
+      <span class="mock-tag">Example · the 48-hour follow-through email</span>
+      <div class="m-email">
+        <div class="ehd">
+          <div class="subj">Your plan, typed up — and your three</div>
+          <div class="meta">Positive Partnerships &lt;hello@positivepartnerships.com.au&gt; · to Sam · Monday 9:04 am</div>
+        </div>
+        <div class="ebd">
+          <p>Hi Sam — thanks for spending Saturday with us. Your one-page plan is attached, typed up
+          and ready for the fridge door.</p>
+          <p>And as promised: not our whole library. Based on what you told us, <strong>here are your three</strong>:</p>
+          <div class="m-res"><span class="rt">Fact sheet</span> Morning routines that lower the temperature</div>
+          <div class="m-res"><span class="rt o">Podcast</span> Ep. 12 — Two parents on the school-gate handover</div>
+          <div class="m-res"><span class="rt g">Tool</span> The energy-accounting checklist</div>
+          <span class="m-att">📎 Sam — My one-page plan.pdf</span>
+          <p style="margin-top:16px">The Term 2 campfire is lit on <strong>12 May</strong> — your seat is held.</p>
+        </div>
+      </div>
+      <p class="mock-cap">Personal, specific, and two days after the workshop — the moment most programs go silent.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The campfire community</h4><span class="badge sig">Signature move</span></div>
+      <p class="mv-desc">Each term, the community is lit: a themed webinar (the ~3 planned per year) paired
+      with a two-week facilitated discussion sprint, aligned to that term's school-year moment. Between
+      fires: light curation, question harvesting, and peer answers surfaced. Alumni of every workshop,
+      everywhere, share one national community with a predictable pulse.</p>
+      <p class="mv-why"><b>Why it stands out:</b> everyone builds forums; almost nobody designs the rhythm
+      that keeps them alive. Predictable gatherings also suit families who can't sustain always-on
+      participation — showing up termly is a legitimate way to belong.</p>
+    </div>
+
+    <div class="mock">
+      <span class="mock-tag">Example · inside the community, week of a campfire</span>
+      <div class="m-thread">
+        <div class="tp">
+          <div class="av">PP</div>
+          <div>
+            <div class="pin">Pinned · Campfire #2 · lit until Fri 22 May</div>
+            <div class="who">Positive Partnerships <span class="role">· Facilitator</span></div>
+            <div class="txt">Campfire #2 is lit. This fortnight: <strong>NCCD conversations without the
+            jargon</strong> — Tuesday's webinar replay is up. What's one question you're taking into
+            your next school meeting?</div>
+          </div>
+        </div>
+        <div class="tp rep">
+          <div class="av o">MK</div>
+          <div>
+            <div class="who">Mel K. <span class="role">· Parent, WA · Mandurah workshop</span></div>
+            <div class="txt">Used the phrase "reasonable adjustments" for the first time in our meeting
+            today. It changed the whole conversation.</div>
+          </div>
+        </div>
+        <div class="tp rep">
+          <div class="av b">DT</div>
+          <div>
+            <div class="who">Dan T. <span class="role">· Parent, NSW · Newcastle workshop</span></div>
+            <div class="txt">Following — our review is next week and I have no idea what evidence the
+            school already collects. Is that something I can just ask for?</div>
+          </div>
+        </div>
+        <div class="tfoot">42 replies · quiet curation between fires · next campfire lit 4 Aug</div>
+      </div>
+      <p class="mock-cap">A community with a heartbeat: facilitated and warm while the fire is lit, quietly curated between — and every unanswered question feeds the harvest.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The living shelf</h4><span class="badge now">Ready now</span></div>
+      <p class="mv-desc">Resources curated as pathways, not a library dump — "starting a new school year,"
+      "preparing for an NCCD conversation," "planning the holidays." Each campfire and question-harvest
+      cycle re-curates the shelf, so it demonstrably improves with the community's use.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The six-month check-back</h4><span class="badge next">Build next</span></div>
+      <p class="mv-desc">A two-minute "how's the plan going?" micro-survey six months after each workshop.
+      It feeds the engagement KPIs with follow-through evidence most programs can't produce — and its answers
+      become question-harvest fuel.</p>
+    </div>
+
+    <div class="move">
+      <div class="mv-head"><h4>The loop closes</h4><span class="badge next">Build next</span></div>
+      <p class="mv-desc">Sustained alumni are invited onwards: ambassador for the next regional workshop,
+      parent voice on the podcast, co-design participant for future content. Stage five's output is
+      stage two's strongest channel.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 PHASE ARC ================= -->
+<section id="arc" class="bg-white">
+  <div class="container">
+    <div class="sec-kicker">The phase arc</div>
+    <h2>How it matures, year on year</h2>
+    <p class="sec-intro">The annual cycle repeats; each year it runs on better rails. Build the
+    infrastructure once in Year 1, then compound.</p>
+
+    <div class="arc">
+      <div class="yr">
+        <span class="y">Year 1 · 2026–27</span>
+        <h4>Lay the rails</h4>
+        <ul>
+          <li>Region playbook, arrival journey &amp; 48-hour follow-through built and automated</li>
+          <li>EOI register live; postcode demand map starts filling</li>
+          <li>Welcome pathway launches with the online learning platform (from 1 Jul 2026)</li>
+          <li>Community platform chosen; first campfires lit</li>
+          <li>First full question-harvest cycle runs</li>
+        </ul>
+      </div>
+      <div class="yr y2c">
+        <span class="y">Year 2 · 2027–28</span>
+        <h4>Compound</h4>
+        <ul>
+          <li>Partner relay at full scale through PL &amp; Whole School services</li>
+          <li>Workshops scheduled from the demand map — arriving pre-sold</li>
+          <li>Starter packs personalised from registration data</li>
+          <li>Alumni ambassador program formalised</li>
+          <li>CRC co-authored guidance content flows into every stage</li>
+        </ul>
+      </div>
+      <div class="yr y3c">
+        <span class="y">Year 3 · 2028–29</span>
+        <h4>Hand over the fire</h4>
+        <ul>
+          <li>Campfires increasingly peer-hosted; alumni voices lead</li>
+          <li>Word-of-mouth &amp; relay become the primary discovery channels</li>
+          <li>Three years of lifecycle data → the follow-through evidence story for extension</li>
+          <li>The model itself becomes shareable sector practice</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 SYSTEMS ================= -->
+<section id="systems" class="bg-light">
+  <div class="container">
+    <div class="sec-kicker">What we build</div>
+    <h2>Five pieces of quiet infrastructure</h2>
+    <p class="sec-intro">The whole strategy runs on five things the digital team builds once and
+    every workshop then inherits. No new headcount assumed; mostly configuration of what we have.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <caption>The digital team build list</caption>
+        <thead><tr><th>System</th><th>What it is</th><th>Powers</th></tr></thead>
+        <tbody>
+          <tr><td class="k">EOI register</td><td><strong>"Bring a workshop near me"</strong> form + postcode demand map, alongside existing registration</td><td>Demand-mapped scheduling, warm launch lists</td></tr>
+          <tr><td class="k">Lifecycle journeys</td><td>Five automated email/SMS sequences: regional launch · arrival · 48-hour · check-back · Field Guide</td><td>Stages 2, 3, 5 running without manual effort</td></tr>
+          <tr><td class="k">Community home</td><td>One platform decision, made early — where the campfires burn and the network lives</td><td>Stage 5; in-room sign-up on the day</td></tr>
+          <tr><td class="k">Content pipeline</td><td>The ~23 pieces mapped to the school-year rhythm, steered by the question harvest</td><td>Stage 1; every campaign's raw material</td></tr>
+          <tr><td class="k">Lifecycle dashboard</td><td>One view: EOI → registration → attendance → community activity → check-back</td><td>Director reporting; engagement &amp; accessibility KPIs</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="crc">
+      <p><strong>Ready to receive the CRC work.</strong> The forthcoming co-authored guidance changes
+      <em>what we say</em>, not <em>how families move</em>. When it lands, it slots into the content
+      rhythm, the welcome pathway, the workshop spine, and the living shelf — the lifecycle is the
+      vessel built and waiting for it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 09 STANDOUT ================= -->
+<section id="standout" class="bg-white">
+  <div class="container">
+    <div class="sec-kicker">For the director</div>
+    <h2>Where we stand out</h2>
+    <p class="sec-intro">If we do only six things beyond business-as-usual, these are the six —
+    each one something comparable national programs are not doing.</p>
+
+    <div class="sig-grid">
+      <div class="sig-card"><div class="num">1</div><div><h4>Demand-mapped scheduling</h4><p class="d">Families raise a hand all year; workshops go where the hands are; every workshop launches to a warm list. "You asked — we're coming."</p></div></div>
+      <div class="sig-card"><div class="num">2</div><div><h4>The partner relay</h4><p class="d">Twelve thousand educators a year leave our other workshops carrying a ready-made invitation to families. Our own services are the channel.</p></div></div>
+      <div class="sig-card"><div class="num">3</div><div><h4>Know before you go</h4><p class="d">Pre-visit accessibility pages for parents — practising with families exactly what we teach schools. The pre-workshop experience is the message.</p></div></div>
+      <div class="sig-card"><div class="num">4</div><div><h4>The question harvest</h4><p class="d">Every touchpoint collects family questions; the questions steer the content, the FAQs, and the workshops. Broadcast becomes conversation.</p></div></div>
+      <div class="sig-card"><div class="num">5</div><div><h4>The campfire community</h4><p class="d">A national alumni network with a termly heartbeat instead of an always-on forum that goes quiet. Designed rhythm keeps it alive.</p></div></div>
+      <div class="sig-card"><div class="num">6</div><div><h4>The school-year rhythm</h4><p class="d">Content timed to the moments families are actually living — settling in, reports, NCCD, transition — so Positive Partnerships is there before they go looking.</p></div></div>
+    </div>
+
+    <div class="quote">
+      <blockquote>Meet the targets by being unforgettable between workshops — the workshop then fills itself.</blockquote>
+      <cite>The strategy, in one line</cite>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="foot-in">
+    <img src="assets/pp-logo-white.svg" alt="Positive Partnerships logo">
+    <div class="fr">
+      <b>The Parent &amp; Carer Lifecycle</b> · Phase 5 · Digital team working strategy · v0.2<br>
+      Internal draft for director discussion. Designed to align with the forthcoming
+      Positive Partnerships × Autism CRC co-authored work.<br>
+      Companion documents: Workshop Blueprint · Service Brief · Anchor Atlas
+    </div>
+  </div>
+</footer>
+
+<script>
+// In-page nav active-state on scroll
+const links=[...document.querySelectorAll('#pagenav a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const io=new IntersectionObserver(es=>{
+  es.forEach(e=>{
+    if(e.isIntersecting){
+      links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id));
+    }
+  });
+},{rootMargin:'-20% 0px -70% 0px'});
+secs.forEach(s=>s&&io.observe(s));
+</script>
+</body>
+</html>
